@@ -1,0 +1,18 @@
+# 秘密情報・認証情報を絶対にコミットしない
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+*.muse-github-snapshot-sync.json
+
+# OS・エディタのゴミ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 一時ファイル
+*.tmp
+*.log
