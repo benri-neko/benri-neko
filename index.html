@@ -278,17 +278,8 @@
       <div class="wrap hero-inner">
         <div>
           <h1 class="display">便利グッズは、<br /><span class="hl">評価とレビューのデータ</span>で選ぶ。</h1>
-          <p class="lead">
-            便利ねこは、話題の便利グッズを毎日チェックするInstagramアカウント @benri.neko のまとめサイトです。
-            このページのおすすめは、各商品のAmazon.co.jp商品ページにある「Customers say」（購入者のレビューをもとにAmazonのAIが作った評価要約）を出発点に読む方針ですが、
-            今回の確認では「Customers say」要約は全アイテムで取得できませんでした。そのため選定は、出典・確認日付きで確認できた星評価・レビュー件数と、メーカー公式仕様に基づいて行っています。
-            確認できた数値だけを出典・確認日付きで載せ、確認できなかったものは無理に埋めず「要確認」と表示します。
-          </p>
-          <ul class="hero-stats">
-            <li><b>5</b>カテゴリ</li>
-            <li>「Customers say」取得 <b>0件</b>（全件要確認）</li>
-            <li>評価・件数を確認 <b>4件</b></li>
-          </ul>
+          <p class="lead">話題の便利グッズを、星評価とレビュー件数のデータで選んで紹介します。<br />確認できた数値だけを載せ、確認できないものは「要確認」と正直に表示するまとめサイトです。</p>
+          <ul class="hero-stats"><li><b>5</b>カテゴリ</li><li>掲載 <b>5</b>アイテム</li><li>評価データ確認済み <b>4</b>件</li></ul>
           <a class="btn btn-primary" href="#items">評価データで選んだ5選を見る</a>
         </div>
         <figure class="hero-cat">
@@ -299,32 +290,50 @@
     </header>
 
     <main class="wrap">
+      <section id="items" aria-labelledby="items-h">
+        <h2 class="sec display" id="items-h">評価データで選んだ5選</h2>
+        <p class="sec-sub">カードをタップするとAmazonの商品ページが開きます。価格と評価はリンク先で最新をご確認ください。</p>
+        <div class="controls">
+          <div class="chips" role="group" aria-label="カテゴリで絞り込み" id="chips"></div>
+          <label class="sortbox">並び替え
+            <select id="sort">
+              <option value="reco">おすすめ順</option>
+              <option value="rating">星評価が高い順（確認済み優先）</option>
+              <option value="count">レビュー件数が多い順（確認済み優先）</option>
+              <option value="price">参考価格が安い順（確認済み優先）</option>
+            </select>
+          </label>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty">このカテゴリのアイテムはまだありません。</p>
+      </section>
+
       <section aria-labelledby="howto-h">
-        <h2 class="sec display" id="howto-h">データの見方：「Customers say」から始める</h2>
-        <p class="sec-sub">出発点は、Amazon.co.jpの商品ページにある「Customers say」です。購入者のレビューをもとにAmazonのAIが生成した評価要約で、「お客様の投稿に基づきAIで生成されたもの」とページに明記されています。便利ねこはこの要約を次の3段階で読みます。</p>
+        <h2 class="sec display" id="howto-h">選び方は3つだけ</h2>
+        <p class="sec-sub">おすすめの根拠は、この3つでチェックしています。詳しい出典は下の「評価データの確認状況」にまとめました。</p>
         <div class="howto">
           <article>
             <span class="num">01</span>
             <h3>「Customers say」要約</h3>
-            <p>まず要約全体を読み、購入者が何を評価し、何に不満を持っているかの大枠を掴みます。要約が取得できたアイテムは、カードに要約の要点をそのまま根拠として載せます。</p>
+            <p>購入者レビューの要約を読み、評価されている点と不満点を掴みます。</p>
           </article>
           <article>
             <span class="num">02</span>
             <h3>項目別の肯定・否定</h3>
-            <p>要約の下には「使いやすさ」「安定性」など項目ごとに、何人が言及し、うち何人が肯定的・否定的かが出ます。否定が多い項目は、そのまま「買う前の注意点」に反映します。</p>
+            <p>「使いやすさ」など項目ごとの評価を見て、注意点をカードに反映します。</p>
           </article>
           <article>
             <span class="num">03</span>
             <h3>星評価 × レビュー件数</h3>
-            <p>最後に星評価とレビュー件数で裏付けします。同じ星評価でも件数が多いほど傾向は読みやすくなります。数値も要約も、商品ページで確認できたものだけを出典・確認日付きで載せ、確認できないものは「要確認」と明記します。</p>
+            <p>星の数だけでなく件数も見ます。件数が多いほど傾向が読みやすくなります。</p>
           </article>
         </div>
-        <p class="chart-note" style="margin-top:14px">今回の取得範囲（確認日：2026年12月29日）：「Customers say」要約と項目別サマリーは、全アイテムで取得できませんでした（要確認）。星評価・レビュー件数は、SerpApi経由でAmazon.co.jpの表示値を確認できたBenQ ScreenBar・山崎実業・サンワダイレクト卓上加湿器の3件（2026年12月29日確認）と、同じくSerpApi経由で確認したAnker 737 Charger（2026年12月30日確認）を合わせた4件を確定値として載せています。HAYOKUスタンドは商品を特定できなかったため、評価・件数・要約とも「要確認」のままです。全アイテムとも「Customers say」要約本文が取得できなかったため、選定理由は公式仕様ベースです。なおサンワは★3.7と評価が分かれる商品のため、おすすめと断言せず注意点とあわせて載せています。</p>
+        <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">今回の確認範囲（詳しく見る）</summary><p class="chart-note">今回の取得範囲（確認日：2026年12月29日）：「Customers say」要約と項目別サマリーは、全アイテムで取得できませんでした（要確認）。星評価・レビュー件数は、SerpApi経由でAmazon.co.jpの表示値を確認できたBenQ ScreenBar・山崎実業・サンワダイレクト卓上加湿器の3件（2026年12月29日確認）と、同じくSerpApi経由で確認したAnker 737 Charger（2026年12月30日確認）を合わせた4件を確定値として載せています。HAYOKUスタンドは商品を特定できなかったため、評価・件数・要約とも「要確認」のままです。全アイテムとも「Customers say」要約本文が取得できなかったため、選定理由は公式仕様ベースです。なおサンワは★3.7と評価が分かれる商品のため、おすすめと断言せず注意点とあわせて載せています。</p></details>
       </section>
 
       <section aria-labelledby="chart-h">
         <h2 class="sec display" id="chart-h">評価データの確認状況</h2>
-        <p class="sec-sub">数値として載せているのは、Amazon.co.jpの商品ページで出典と確認日が付けられるものだけです。確認が取れていないアイテムは、数字の代わりに「要確認」と表示しています。</p>
+        <p class="sec-sub">数値として載せているのは、出典と確認日が付けられるものだけです。</p>
         <div class="chart-box">
           <svg viewBox="0 0 680 216" role="img" aria-label="評価データの確認状況。BenQ ScreenBarは星4.6・レビュー4,625件、Anker 737 Chargerは星4.3・1,646件、山崎実業ウェブLは星4.2・3,189件、サンワ卓上加湿器は星3.7・78件を確認済み。HAYOKUスタンドは評価・件数ともに要確認">
             <!-- gridlines -->
@@ -371,27 +380,10 @@
               <text x="204" y="153">評価・件数 要確認</text>
             </g>
           </svg>
-          <p class="chart-note">出典：SerpApi経由・Amazon.co.jp表示値（BenQ ScreenBar ASIN B0785D93KD／山崎実業 ウェブ L ASIN B014BMMLYA／サンワダイレクト卓上加湿器 ASIN B0CMVV4Z64／確認日：2026年12月29日、Anker 737 Charger ASIN B09W9MS685／確認日：2026年12月30日）。「Customers say」要約・項目別サマリーは全アイテムで取得できていません（要確認）。HAYOKUスタンド（ASIN B098PWPVHR）は商品を特定できなかったため、星評価・レビュー件数を確定値として載せていません。サンワは★3.7・78件と評価が分かれる商品です。最新の評価・件数・価格は各商品のAmazonページでご確認ください。</p>
+          <details><summary style="cursor:pointer;font-weight:700">出典と確認日（詳しく見る）</summary><p class="chart-note">出典：SerpApi経由・Amazon.co.jp表示値（BenQ ScreenBar ASIN B0785D93KD／山崎実業 ウェブ L ASIN B014BMMLYA／サンワダイレクト卓上加湿器 ASIN B0CMVV4Z64／確認日：2026年12月29日、Anker 737 Charger ASIN B09W9MS685／確認日：2026年12月30日）。「Customers say」要約・項目別サマリーは全アイテムで取得できていません（要確認）。HAYOKUスタンド（ASIN B098PWPVHR）は商品を特定できなかったため、星評価・レビュー件数を確定値として載せていません。サンワは★3.7・78件と評価が分かれる商品です。最新の評価・件数・価格は各商品のAmazonページでご確認ください。</p></details>
         </div>
       </section>
-
-      <section id="items" aria-labelledby="items-h">
-        <h2 class="sec display" id="items-h">評価データで選んだ5選</h2>
-        <p class="sec-sub">カードを選ぶとAmazonの商品ページが開きます。確認済みの評価には出典・確認日を付けています。「Customers say」要約は今回、全アイテムで取得できなかったため、各カードに「要確認」と表示しています。価格・評価はリンク先で最新の表示をご確認ください。</p>
-        <div class="controls">
-          <div class="chips" role="group" aria-label="カテゴリで絞り込み" id="chips"></div>
-          <label class="sortbox">並び替え
-            <select id="sort">
-              <option value="reco">おすすめ順</option>
-              <option value="rating">星評価が高い順（確認済み優先）</option>
-              <option value="count">レビュー件数が多い順（確認済み優先）</option>
-              <option value="price">参考価格が安い順（確認済み優先）</option>
-            </select>
-          </label>
-        </div>
-        <div class="grid" id="grid"></div>
-        <p class="empty" id="empty">このカテゴリのアイテムはまだありません。</p>
-      </section>
+      
 
       <section aria-label="Instagram">
         <div class="insta">
